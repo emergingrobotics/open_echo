@@ -1,0 +1,6 @@
+[submodule "pico-docs"]
+	path = pico-docs
+	url = git@github.com:emergingrobotics/rpi-pico-dev-notes.git
+[submodule "kicad-docs"]
+	path = kicad-docs
+	url = git@github.com:emergingrobotics/kicad-circuit-dev-notes.git

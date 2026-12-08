@@ -147,6 +147,20 @@ Key registers configured by the firmware:
 
 See [TUSS4470 Datasheet Table 7.1](https://www.ti.com/lit/ds/symlink/tuss4470.pdf) for complete register documentation.
 
+## Sourcing the TUSS4470
+
+The key IC (TUSS4470TRTJR, QFN-20 package) is available from these distributors:
+
+| Distributor | Link | Notes |
+|-------------|------|-------|
+| DigiKey | [TUSS4470TRTJR](https://www.digikey.com/en/products/detail/texas-instruments/TUSS4470TRTJR/11502045) | Ships same day |
+| LCSC Electronics | [C1855776](https://www.lcsc.com/product-detail/C1855776.html) | From ~$2, integrates with JLCPCB assembly |
+| Arrow | [TUSS4470TRTJR](https://www.arrow.com/en/products/tuss4470trtjr/texas-instruments) | Extended same-day shipping |
+| JLCPCB Parts | [C1855776](https://jlcpcb.com/partdetail/TexasInstruments-TUSS4470TRTJR/C1855776) | Available for JLCPCB SMT assembly |
+| TI.com | [TUSS4470TRTJR](https://www.ti.com/product/TUSS4470/part-details/TUSS4470TRTJR) | Direct from manufacturer |
+
+The QFN-20 package is difficult to hand-solder. JLCPCB assembly with parts sourced from LCSC is a practical option for small quantities.
+
 ## References
 
 - [TUSS4470 Datasheet](https://www.ti.com/lit/ds/symlink/tuss4470.pdf)

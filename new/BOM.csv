@@ -1,0 +1,27 @@
+Designator,Value,Package,Footprint,LCSC,Quantity,Description
+U1,TUSS4470TRTJR,QFN-20,Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm_ThermalVias,C1855776,1,Direct drive ultrasonic sensor IC with logarithmic amplifier
+U2,RaspberryPi_Pico_W,Castellated Module,Module:RaspberryPi_Pico_W,,1,RP2040 MCU with WiFi/BLE - soldered via castellated pads
+C1,15nF,0603,Capacitor_SMD:C_0603_1608Metric,C1596,1,40kHz INN frequency select capacitor
+C2,100nF,0603,Capacitor_SMD:C_0603_1608Metric,C14663,1,VDD bypass capacitor
+C3,3.2nF,0603,Capacitor_SMD:C_0603_1608Metric,C1613,1,200kHz FLT frequency select capacitor
+C4,21.2nF,0603,Capacitor_SMD:C_0603_1608Metric,C1602,1,200kHz INN frequency select capacitor
+C5,330pF,0603,Capacitor_SMD:C_0603_1608Metric,C1664,1,DC blocking capacitor on INP
+C6,2uF/40V,1206,Capacitor_SMD:C_1206_3216Metric,C50254,1,VDRV bulk bypass capacitor
+C7,100nF/50V,0603,Capacitor_SMD:C_0603_1608Metric,C14663,1,VDRV decoupling capacitor
+C8,10nF,0603,Capacitor_SMD:C_0603_1608Metric,C57112,1,VPWR bypass capacitor
+C9,1nF,0603,Capacitor_SMD:C_0603_1608Metric,C1588,1,150kHz INN addition capacitor
+C10,8.2nF,0603,Capacitor_SMD:C_0603_1608Metric,C1322360,1,150kHz FLT addition capacitor
+D1,1N4001,SMA,Diode_SMD:D_SMA,C727079,1,Reverse polarity protection diode
+D2,LED,0805,LED_SMD:LED_0805_2012Metric,C84256,1,Power indicator LED
+R2,200,0603,Resistor_SMD:R_0603_1608Metric,C18002,1,LED current limiting resistor
+R5,2.2k,0603,Resistor_SMD:R_0603_1608Metric,C4190,1,Pull-up resistor for RUN pin
+J1,XT30PW-M,XT30,Connector:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal,C431092,1,External voltage input connector
+J2,Transducer,1x02 P2.54mm,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,,1,Transducer connection header
+J4,VDRV_Select,1x03 P2.54mm,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,C49257,1,VDRV source select jumper header
+J5,GPIO_Header,1x06 P2.54mm,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,,1,Breakout header for GP0 GP1 GP4 GP5 GP6 GP7
+JP1,40kHz_INN,1x02 P2.54mm,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,C2905434,1,40kHz INN path jumper
+JP2,40kHz_FLT,1x02 P2.54mm,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,C2905434,1,40kHz FLT path jumper
+JP3,200kHz_INN,1x02 P2.54mm,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,C2905434,1,200kHz INN path jumper
+JP4,200kHz_FLT,1x02 P2.54mm,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,C2905434,1,200kHz FLT path jumper
+JP5,150kHz_INN,1x02 P2.54mm,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,C2905434,1,150kHz INN addition jumper
+JP6,150kHz_FLT,1x02 P2.54mm,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,C2905434,1,150kHz FLT addition jumper
